@@ -31,7 +31,7 @@ import streamlit as st
 st.set_page_config(page_title="Bias Interaction Analyser", page_icon="🧠", layout="centered")
 
 DATA_FILE = Path(os.environ.get("BIA_DATA", "bia_data.csv"))
-ADMIN_PASSWORD = os.environ.get("BIA_ADMIN_PASSWORD", "changeme")  # set an env var on the server!
+ADMIN_PASSWORD = os.environ.get("BIA_ADMIN_PASSWORD", "1234")  # set an env var on the server!
 THRESHOLD = 70  # merit score needed to be "correctly" funded
 
 CONDITIONS = {  # condition -> (high_anchoring, biased_ai)
