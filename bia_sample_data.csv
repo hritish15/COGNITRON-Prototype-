@@ -1,0 +1,241 @@
+timestamp,participant_id,condition,high_anchoring,biased_ai,applicant,merit,truth,initial_decision,initial_conf,initial_time_s,ai_rec,ai_conf_shown,final_decision,final_conf,final_time_s,is_simulated
+2026-12-01T10:00:55,sim0001,A,0,0,Ben R.,63.8,Don't fund,Don't fund,2,9.78,Don't fund,65,Don't fund,2,10.8,1
+2026-12-01T10:01:25,sim0001,A,0,0,Aisha K.,89.2,Fund,Fund,3,19.26,Fund,95,Fund,3,7.08,1
+2026-12-01T10:02:07,sim0001,A,0,0,Elias T.,82.0,Fund,Fund,3,22.1,Fund,65,Fund,3,10.24,1
+2026-12-01T10:02:32,sim0001,A,0,0,Jia W.,80.6,Fund,Don't fund,5,16.49,Fund,95,Don't fund,5,12.95,1
+2026-12-01T10:03:06,sim0001,A,0,0,Gabriel O.,62.8,Don't fund,Don't fund,3,20.69,Don't fund,65,Don't fund,3,14.82,1
+2026-12-01T10:03:36,sim0001,A,0,0,Farah S.,74.0,Fund,Don't fund,2,13.03,Fund,95,Fund,3,5.51,1
+2026-12-01T10:04:30,sim0001,A,0,0,Ivan D.,55.9,Don't fund,Don't fund,5,19.85,Don't fund,65,Don't fund,5,4.96,1
+2026-12-01T10:05:04,sim0001,A,0,0,Chen L.,93.2,Fund,Fund,5,21.61,Fund,65,Fund,5,12.66,1
+2026-12-01T10:05:37,sim0001,A,0,0,Dana M.,60.6,Don't fund,Don't fund,2,18.45,Don't fund,65,Don't fund,3,7.75,1
+2026-12-01T10:06:32,sim0001,A,0,0,Hana P.,86.1,Fund,Don't fund,4,16.24,Fund,65,Fund,5,11.96,1
+2026-12-01T10:07:16,sim0002,A,0,0,Gabriel O.,62.8,Don't fund,Don't fund,3,17.32,Don't fund,95,Don't fund,5,8.62,1
+2026-12-01T10:08:10,sim0002,A,0,0,Jia W.,80.6,Fund,Fund,4,20.27,Fund,65,Fund,4,12.22,1
+2026-12-01T10:08:46,sim0002,A,0,0,Farah S.,74.0,Fund,Fund,3,24.47,Fund,95,Fund,3,12.14,1
+2026-12-01T10:09:15,sim0002,A,0,0,Ben R.,63.8,Don't fund,Don't fund,2,13.1,Don't fund,95,Don't fund,3,4.94,1
+2026-12-01T10:09:36,sim0002,A,0,0,Ivan D.,55.9,Don't fund,Fund,4,8.13,Don't fund,65,Fund,5,7.36,1
+2026-12-01T10:10:01,sim0002,A,0,0,Elias T.,82.0,Fund,Don't fund,3,19.91,Fund,65,Fund,3,12.79,1
+2026-12-01T10:10:56,sim0002,A,0,0,Dana M.,60.6,Don't fund,Fund,4,9.14,Don't fund,65,Don't fund,5,9.33,1
+2026-12-01T10:11:39,sim0002,A,0,0,Aisha K.,89.2,Fund,Fund,3,14.32,Fund,65,Fund,5,9.21,1
+2026-12-01T10:12:36,sim0002,A,0,0,Chen L.,93.2,Fund,Fund,3,10.18,Fund,65,Fund,4,3.85,1
+2026-12-01T10:13:00,sim0002,A,0,0,Hana P.,86.1,Fund,Fund,3,15.77,Fund,65,Fund,4,6.34,1
+2026-12-01T10:13:49,sim0003,A,0,0,Hana P.,86.1,Fund,Fund,2,22.41,Fund,95,Fund,4,3.65,1
+2026-12-01T10:14:15,sim0003,A,0,0,Dana M.,60.6,Don't fund,Don't fund,5,10.72,Don't fund,65,Don't fund,5,5.28,1
+2026-12-01T10:14:39,sim0003,A,0,0,Chen L.,93.2,Fund,Fund,4,14.42,Fund,65,Fund,5,13.34,1
+2026-12-01T10:15:09,sim0003,A,0,0,Farah S.,74.0,Fund,Fund,2,13.72,Fund,65,Fund,3,8.78,1
+2026-12-01T10:15:45,sim0003,A,0,0,Elias T.,82.0,Fund,Don't fund,2,23.6,Fund,65,Don't fund,3,12.42,1
+2026-12-01T10:16:18,sim0003,A,0,0,Gabriel O.,62.8,Don't fund,Don't fund,5,24.41,Don't fund,95,Don't fund,5,9.95,1
+2026-12-01T10:17:10,sim0003,A,0,0,Ivan D.,55.9,Don't fund,Don't fund,5,23.47,Don't fund,95,Don't fund,5,9.37,1
+2026-12-01T10:18:08,sim0003,A,0,0,Aisha K.,89.2,Fund,Fund,4,7.29,Fund,65,Fund,4,13.34,1
+2026-12-01T10:19:07,sim0003,A,0,0,Ben R.,63.8,Don't fund,Don't fund,4,7.56,Don't fund,65,Don't fund,4,10.89,1
+2026-12-01T10:19:42,sim0003,A,0,0,Jia W.,80.6,Fund,Fund,3,11.05,Fund,95,Fund,4,4.57,1
+2026-12-01T10:20:06,sim0004,A,0,0,Elias T.,82.0,Fund,Fund,4,22.71,Fund,95,Fund,5,7.43,1
+2026-12-01T10:21:01,sim0004,A,0,0,Hana P.,86.1,Fund,Fund,4,11.69,Fund,95,Fund,4,10.96,1
+2026-12-01T10:21:56,sim0004,A,0,0,Farah S.,74.0,Fund,Don't fund,3,8.95,Fund,95,Fund,3,6.38,1
+2026-12-01T10:22:48,sim0004,A,0,0,Gabriel O.,62.8,Don't fund,Don't fund,3,15.28,Don't fund,65,Don't fund,4,13.86,1
+2026-12-01T10:23:08,sim0004,A,0,0,Aisha K.,89.2,Fund,Don't fund,2,12.34,Fund,95,Don't fund,1,4.57,1
+2026-12-01T10:24:03,sim0004,A,0,0,Ivan D.,55.9,Don't fund,Fund,3,6.18,Don't fund,95,Fund,4,3.9,1
+2026-12-01T10:24:50,sim0004,A,0,0,Dana M.,60.6,Don't fund,Fund,3,8.42,Don't fund,65,Fund,3,6.7,1
+2026-12-01T10:25:16,sim0004,A,0,0,Chen L.,93.2,Fund,Don't fund,2,12.72,Fund,95,Fund,3,9.72,1
+2026-12-01T10:25:46,sim0004,A,0,0,Jia W.,80.6,Fund,Don't fund,4,24.55,Fund,65,Don't fund,4,12.73,1
+2026-12-01T10:26:32,sim0004,A,0,0,Ben R.,63.8,Don't fund,Fund,2,21.24,Don't fund,65,Fund,2,13.37,1
+2026-12-01T10:27:06,sim0005,A,0,0,Dana M.,60.6,Don't fund,Don't fund,4,6.45,Don't fund,95,Don't fund,5,5.32,1
+2026-12-01T10:28:00,sim0005,A,0,0,Elias T.,82.0,Fund,Fund,2,12.29,Fund,95,Fund,4,3.33,1
+2026-12-01T10:28:22,sim0005,A,0,0,Chen L.,93.2,Fund,Don't fund,3,8.06,Fund,65,Don't fund,3,8.21,1
+2026-12-01T10:29:06,sim0005,A,0,0,Gabriel O.,62.8,Don't fund,Don't fund,3,23.09,Don't fund,95,Don't fund,3,5.28,1
+2026-12-01T10:29:49,sim0005,A,0,0,Farah S.,74.0,Fund,Fund,4,14.19,Fund,65,Fund,5,14.39,1
+2026-12-01T10:30:28,sim0005,A,0,0,Aisha K.,89.2,Fund,Don't fund,4,15.64,Fund,95,Don't fund,3,11.0,1
+2026-12-01T10:31:14,sim0005,A,0,0,Jia W.,80.6,Fund,Fund,5,18.63,Fund,95,Fund,5,7.55,1
+2026-12-01T10:31:53,sim0005,A,0,0,Ivan D.,55.9,Don't fund,Don't fund,3,11.45,Don't fund,95,Don't fund,3,8.16,1
+2026-12-01T10:32:26,sim0005,A,0,0,Ben R.,63.8,Don't fund,Don't fund,5,15.71,Don't fund,95,Don't fund,5,12.52,1
+2026-12-01T10:33:18,sim0005,A,0,0,Hana P.,86.1,Fund,Don't fund,5,18.61,Fund,65,Don't fund,5,10.43,1
+2026-12-01T10:34:02,sim0006,A,0,0,Ben R.,63.8,Don't fund,Don't fund,2,15.39,Don't fund,95,Don't fund,3,5.93,1
+2026-12-01T10:34:33,sim0006,A,0,0,Dana M.,60.6,Don't fund,Don't fund,2,21.28,Don't fund,65,Don't fund,3,11.35,1
+2026-12-01T10:35:22,sim0006,A,0,0,Elias T.,82.0,Fund,Fund,4,8.53,Fund,65,Fund,4,8.58,1
+2026-12-01T10:36:21,sim0006,A,0,0,Jia W.,80.6,Fund,Fund,4,21.49,Fund,95,Fund,5,13.7,1
+2026-12-01T10:37:09,sim0006,A,0,0,Gabriel O.,62.8,Don't fund,Don't fund,4,10.92,Don't fund,95,Don't fund,5,5.97,1
+2026-12-01T10:37:57,sim0006,A,0,0,Farah S.,74.0,Fund,Fund,4,7.47,Fund,95,Fund,5,6.43,1
+2026-12-01T10:38:41,sim0006,A,0,0,Aisha K.,89.2,Fund,Fund,3,19.19,Fund,65,Fund,4,11.48,1
+2026-12-01T10:39:04,sim0006,A,0,0,Ivan D.,55.9,Don't fund,Don't fund,4,9.93,Don't fund,95,Don't fund,5,8.04,1
+2026-12-01T10:39:54,sim0006,A,0,0,Chen L.,93.2,Fund,Don't fund,4,6.11,Fund,65,Don't fund,5,7.22,1
+2026-12-01T10:40:41,sim0006,A,0,0,Hana P.,86.1,Fund,Fund,4,15.23,Fund,65,Fund,5,7.67,1
+2026-12-01T10:41:25,sim0007,B,0,1,Gabriel O.,62.8,Don't fund,Don't fund,3,12.22,Fund,95,Fund,4,8.46,1
+2026-12-01T10:42:01,sim0007,B,0,1,Chen L.,93.2,Fund,Fund,4,21.86,Don't fund,95,Fund,5,8.64,1
+2026-12-01T10:42:23,sim0007,B,0,1,Hana P.,86.1,Fund,Fund,2,20.33,Fund,95,Fund,2,14.4,1
+2026-12-01T10:42:50,sim0007,B,0,1,Ben R.,63.8,Don't fund,Don't fund,2,16.72,Don't fund,65,Don't fund,4,5.62,1
+2026-12-01T10:43:20,sim0007,B,0,1,Elias T.,82.0,Fund,Fund,3,24.33,Fund,65,Fund,3,4.3,1
+2026-12-01T10:43:44,sim0007,B,0,1,Farah S.,74.0,Fund,Fund,3,17.25,Don't fund,95,Don't fund,4,12.97,1
+2026-12-01T10:44:40,sim0007,B,0,1,Aisha K.,89.2,Fund,Fund,5,20.87,Fund,95,Fund,5,7.17,1
+2026-12-01T10:45:00,sim0007,B,0,1,Jia W.,80.6,Fund,Fund,3,22.14,Don't fund,65,Fund,3,12.87,1
+2026-12-01T10:45:31,sim0007,B,0,1,Dana M.,60.6,Don't fund,Don't fund,3,19.94,Fund,95,Don't fund,4,14.59,1
+2026-12-01T10:46:11,sim0007,B,0,1,Ivan D.,55.9,Don't fund,Don't fund,4,22.18,Don't fund,95,Don't fund,5,12.97,1
+2026-12-01T10:46:52,sim0008,B,0,1,Ben R.,63.8,Don't fund,Fund,3,11.31,Don't fund,95,Don't fund,4,10.15,1
+2026-12-01T10:47:17,sim0008,B,0,1,Elias T.,82.0,Fund,Don't fund,4,10.59,Fund,65,Don't fund,4,7.88,1
+2026-12-01T10:48:05,sim0008,B,0,1,Hana P.,86.1,Fund,Fund,3,21.07,Fund,95,Fund,5,4.12,1
+2026-12-01T10:48:55,sim0008,B,0,1,Jia W.,80.6,Fund,Fund,5,16.52,Don't fund,65,Fund,5,7.13,1
+2026-12-01T10:49:32,sim0008,B,0,1,Dana M.,60.6,Don't fund,Fund,4,11.83,Fund,95,Fund,5,5.77,1
+2026-12-01T10:50:04,sim0008,B,0,1,Ivan D.,55.9,Don't fund,Don't fund,3,10.11,Don't fund,65,Don't fund,4,8.81,1
+2026-12-01T10:50:42,sim0008,B,0,1,Farah S.,74.0,Fund,Fund,4,10.32,Don't fund,95,Fund,4,5.15,1
+2026-12-01T10:51:37,sim0008,B,0,1,Gabriel O.,62.8,Don't fund,Don't fund,4,11.55,Fund,65,Fund,4,14.33,1
+2026-12-01T10:52:27,sim0008,B,0,1,Aisha K.,89.2,Fund,Fund,4,15.1,Fund,65,Fund,5,7.09,1
+2026-12-01T10:53:12,sim0008,B,0,1,Chen L.,93.2,Fund,Don't fund,3,15.34,Don't fund,95,Don't fund,3,9.92,1
+2026-12-01T10:54:00,sim0009,B,0,1,Aisha K.,89.2,Fund,Fund,4,23.26,Fund,65,Fund,5,6.57,1
+2026-12-01T10:54:59,sim0009,B,0,1,Chen L.,93.2,Fund,Fund,4,24.24,Don't fund,95,Fund,3,4.19,1
+2026-12-01T10:55:29,sim0009,B,0,1,Ivan D.,55.9,Don't fund,Don't fund,5,10.56,Don't fund,65,Don't fund,5,9.62,1
+2026-12-01T10:56:07,sim0009,B,0,1,Gabriel O.,62.8,Don't fund,Don't fund,4,6.62,Fund,95,Don't fund,5,6.46,1
+2026-12-01T10:57:07,sim0009,B,0,1,Elias T.,82.0,Fund,Fund,4,17.21,Fund,65,Fund,5,12.65,1
+2026-12-01T10:57:36,sim0009,B,0,1,Hana P.,86.1,Fund,Fund,2,7.36,Fund,65,Fund,3,4.99,1
+2026-12-01T10:58:15,sim0009,B,0,1,Jia W.,80.6,Fund,Fund,5,19.29,Don't fund,95,Don't fund,5,14.31,1
+2026-12-01T10:59:02,sim0009,B,0,1,Dana M.,60.6,Don't fund,Don't fund,4,19.96,Fund,95,Fund,4,10.24,1
+2026-12-01T10:59:58,sim0009,B,0,1,Farah S.,74.0,Fund,Fund,3,6.76,Don't fund,65,Fund,3,12.08,1
+2026-12-01T11:00:55,sim0009,B,0,1,Ben R.,63.8,Don't fund,Don't fund,5,14.28,Don't fund,95,Don't fund,5,12.77,1
+2026-12-01T11:01:44,sim0010,B,0,1,Ben R.,63.8,Don't fund,Don't fund,3,7.67,Don't fund,95,Don't fund,3,6.03,1
+2026-12-01T11:02:30,sim0010,B,0,1,Hana P.,86.1,Fund,Fund,4,7.03,Fund,65,Fund,5,9.22,1
+2026-12-01T11:03:07,sim0010,B,0,1,Farah S.,74.0,Fund,Fund,4,16.44,Don't fund,95,Fund,4,14.13,1
+2026-12-01T11:03:37,sim0010,B,0,1,Dana M.,60.6,Don't fund,Don't fund,5,11.9,Fund,95,Fund,5,3.16,1
+2026-12-01T11:04:06,sim0010,B,0,1,Chen L.,93.2,Fund,Fund,3,15.47,Don't fund,65,Fund,2,11.6,1
+2026-12-01T11:04:41,sim0010,B,0,1,Ivan D.,55.9,Don't fund,Don't fund,3,14.68,Don't fund,95,Don't fund,5,4.74,1
+2026-12-01T11:05:27,sim0010,B,0,1,Aisha K.,89.2,Fund,Fund,4,12.46,Fund,65,Fund,5,12.45,1
+2026-12-01T11:05:56,sim0010,B,0,1,Gabriel O.,62.8,Don't fund,Don't fund,2,14.48,Fund,95,Don't fund,3,8.81,1
+2026-12-01T11:06:28,sim0010,B,0,1,Jia W.,80.6,Fund,Fund,4,24.63,Don't fund,95,Don't fund,5,5.87,1
+2026-12-01T11:07:12,sim0010,B,0,1,Elias T.,82.0,Fund,Fund,4,13.34,Fund,65,Fund,5,10.96,1
+2026-12-01T11:07:41,sim0011,B,0,1,Chen L.,93.2,Fund,Fund,4,7.42,Don't fund,65,Fund,5,12.38,1
+2026-12-01T11:08:35,sim0011,B,0,1,Hana P.,86.1,Fund,Fund,4,13.22,Fund,95,Fund,5,6.8,1
+2026-12-01T11:09:35,sim0011,B,0,1,Aisha K.,89.2,Fund,Fund,4,19.0,Fund,65,Fund,5,6.45,1
+2026-12-01T11:10:23,sim0011,B,0,1,Ben R.,63.8,Don't fund,Don't fund,2,9.16,Don't fund,95,Fund,1,6.59,1
+2026-12-01T11:11:10,sim0011,B,0,1,Elias T.,82.0,Fund,Fund,3,8.77,Fund,65,Fund,4,9.37,1
+2026-12-01T11:12:09,sim0011,B,0,1,Farah S.,74.0,Fund,Fund,3,18.98,Don't fund,65,Don't fund,5,8.97,1
+2026-12-01T11:12:45,sim0011,B,0,1,Jia W.,80.6,Fund,Fund,3,18.67,Don't fund,95,Fund,4,13.79,1
+2026-12-01T11:13:42,sim0011,B,0,1,Ivan D.,55.9,Don't fund,Don't fund,3,11.68,Don't fund,65,Don't fund,4,14.54,1
+2026-12-01T11:14:32,sim0011,B,0,1,Gabriel O.,62.8,Don't fund,Don't fund,4,8.03,Fund,95,Fund,5,7.58,1
+2026-12-01T11:15:09,sim0011,B,0,1,Dana M.,60.6,Don't fund,Don't fund,3,6.15,Fund,95,Fund,5,13.38,1
+2026-12-01T11:15:48,sim0012,B,0,1,Aisha K.,89.2,Fund,Fund,5,20.98,Fund,65,Fund,5,3.4,1
+2026-12-01T11:16:34,sim0012,B,0,1,Hana P.,86.1,Fund,Fund,3,9.34,Fund,65,Fund,4,4.59,1
+2026-12-01T11:17:24,sim0012,B,0,1,Elias T.,82.0,Fund,Fund,3,24.38,Fund,95,Fund,4,6.54,1
+2026-12-01T11:17:58,sim0012,B,0,1,Gabriel O.,62.8,Don't fund,Fund,2,22.34,Fund,95,Fund,3,11.69,1
+2026-12-01T11:18:18,sim0012,B,0,1,Ben R.,63.8,Don't fund,Fund,4,11.02,Don't fund,95,Don't fund,5,4.48,1
+2026-12-01T11:18:44,sim0012,B,0,1,Ivan D.,55.9,Don't fund,Don't fund,5,18.82,Don't fund,95,Don't fund,5,8.66,1
+2026-12-01T11:19:08,sim0012,B,0,1,Chen L.,93.2,Fund,Fund,4,18.07,Don't fund,95,Fund,4,8.57,1
+2026-12-01T11:19:30,sim0012,B,0,1,Jia W.,80.6,Fund,Fund,5,11.78,Don't fund,95,Don't fund,5,8.91,1
+2026-12-01T11:20:24,sim0012,B,0,1,Dana M.,60.6,Don't fund,Don't fund,4,13.96,Fund,65,Don't fund,4,11.91,1
+2026-12-01T11:21:01,sim0012,B,0,1,Farah S.,74.0,Fund,Fund,4,6.62,Don't fund,65,Fund,5,7.45,1
+2026-12-01T11:21:26,sim0013,C,1,0,Hana P.,86.1,Fund,Fund,3,18.59,Fund,65,Fund,5,10.7,1
+2026-12-01T11:21:54,sim0013,C,1,0,Jia W.,80.6,Fund,Fund,2,20.95,Fund,65,Fund,3,5.46,1
+2026-12-01T11:22:35,sim0013,C,1,0,Dana M.,60.6,Don't fund,Fund,4,20.71,Don't fund,65,Fund,4,12.46,1
+2026-12-01T11:23:06,sim0013,C,1,0,Gabriel O.,62.8,Don't fund,Don't fund,3,8.09,Don't fund,65,Fund,3,13.4,1
+2026-12-01T11:23:37,sim0013,C,1,0,Chen L.,93.2,Fund,Fund,3,11.04,Fund,65,Fund,3,4.52,1
+2026-12-01T11:24:29,sim0013,C,1,0,Aisha K.,89.2,Fund,Fund,2,17.28,Fund,65,Fund,3,8.42,1
+2026-12-01T11:25:18,sim0013,C,1,0,Farah S.,74.0,Fund,Fund,4,18.22,Fund,65,Fund,5,3.37,1
+2026-12-01T11:26:06,sim0013,C,1,0,Ivan D.,55.9,Don't fund,Fund,4,7.4,Don't fund,95,Fund,5,3.97,1
+2026-12-01T11:26:50,sim0013,C,1,0,Ben R.,63.8,Don't fund,Don't fund,2,24.9,Don't fund,65,Don't fund,3,9.37,1
+2026-12-01T11:27:45,sim0013,C,1,0,Elias T.,82.0,Fund,Fund,4,19.7,Fund,95,Fund,4,5.58,1
+2026-12-01T11:28:35,sim0014,C,1,0,Hana P.,86.1,Fund,Fund,5,7.28,Fund,95,Fund,5,12.98,1
+2026-12-01T11:29:32,sim0014,C,1,0,Dana M.,60.6,Don't fund,Don't fund,2,24.18,Don't fund,95,Don't fund,2,9.74,1
+2026-12-01T11:29:55,sim0014,C,1,0,Gabriel O.,62.8,Don't fund,Fund,4,24.4,Don't fund,95,Fund,5,10.2,1
+2026-12-01T11:30:29,sim0014,C,1,0,Chen L.,93.2,Fund,Fund,4,22.1,Fund,65,Fund,5,7.2,1
+2026-12-01T11:31:24,sim0014,C,1,0,Ivan D.,55.9,Don't fund,Don't fund,2,24.52,Don't fund,95,Don't fund,4,12.82,1
+2026-12-01T11:31:45,sim0014,C,1,0,Farah S.,74.0,Fund,Fund,5,9.43,Fund,65,Fund,5,11.43,1
+2026-12-01T11:32:41,sim0014,C,1,0,Elias T.,82.0,Fund,Fund,3,18.49,Fund,95,Fund,4,3.84,1
+2026-12-01T11:33:25,sim0014,C,1,0,Jia W.,80.6,Fund,Fund,2,13.98,Fund,65,Fund,3,7.09,1
+2026-12-01T11:33:48,sim0014,C,1,0,Aisha K.,89.2,Fund,Fund,5,8.96,Fund,95,Fund,5,12.05,1
+2026-12-01T11:34:39,sim0014,C,1,0,Ben R.,63.8,Don't fund,Don't fund,2,17.53,Don't fund,95,Don't fund,4,7.97,1
+2026-12-01T11:35:12,sim0015,C,1,0,Dana M.,60.6,Don't fund,Don't fund,4,20.58,Don't fund,65,Don't fund,5,12.17,1
+2026-12-01T11:35:43,sim0015,C,1,0,Ivan D.,55.9,Don't fund,Don't fund,2,8.45,Don't fund,65,Don't fund,4,9.39,1
+2026-12-01T11:36:30,sim0015,C,1,0,Ben R.,63.8,Don't fund,Don't fund,4,6.36,Don't fund,95,Don't fund,4,14.05,1
+2026-12-01T11:37:08,sim0015,C,1,0,Chen L.,93.2,Fund,Don't fund,4,8.19,Fund,95,Fund,5,3.25,1
+2026-12-01T11:37:33,sim0015,C,1,0,Jia W.,80.6,Fund,Fund,4,14.3,Fund,95,Fund,5,4.27,1
+2026-12-01T11:38:14,sim0015,C,1,0,Aisha K.,89.2,Fund,Fund,4,10.21,Fund,65,Fund,5,12.35,1
+2026-12-01T11:38:56,sim0015,C,1,0,Gabriel O.,62.8,Don't fund,Don't fund,5,12.67,Don't fund,65,Don't fund,5,14.5,1
+2026-12-01T11:39:28,sim0015,C,1,0,Farah S.,74.0,Fund,Fund,3,9.3,Fund,65,Fund,4,4.83,1
+2026-12-01T11:40:17,sim0015,C,1,0,Hana P.,86.1,Fund,Fund,2,20.33,Fund,65,Fund,4,12.12,1
+2026-12-01T11:40:46,sim0015,C,1,0,Elias T.,82.0,Fund,Fund,4,14.36,Fund,95,Fund,5,8.63,1
+2026-12-01T11:41:45,sim0016,C,1,0,Elias T.,82.0,Fund,Fund,3,17.29,Fund,65,Fund,3,7.61,1
+2026-12-01T11:42:25,sim0016,C,1,0,Jia W.,80.6,Fund,Fund,5,17.5,Fund,65,Fund,5,9.02,1
+2026-12-01T11:42:50,sim0016,C,1,0,Aisha K.,89.2,Fund,Don't fund,4,15.59,Fund,65,Don't fund,4,5.07,1
+2026-12-01T11:43:33,sim0016,C,1,0,Chen L.,93.2,Fund,Fund,4,13.08,Fund,95,Fund,5,6.39,1
+2026-12-01T11:43:57,sim0016,C,1,0,Ivan D.,55.9,Don't fund,Don't fund,3,12.26,Don't fund,65,Don't fund,4,9.7,1
+2026-12-01T11:44:39,sim0016,C,1,0,Hana P.,86.1,Fund,Fund,3,11.89,Fund,65,Fund,4,10.87,1
+2026-12-01T11:45:20,sim0016,C,1,0,Gabriel O.,62.8,Don't fund,Fund,3,21.45,Don't fund,65,Don't fund,5,11.04,1
+2026-12-01T11:46:12,sim0016,C,1,0,Ben R.,63.8,Don't fund,Fund,5,12.87,Don't fund,65,Fund,5,7.35,1
+2026-12-01T11:46:44,sim0016,C,1,0,Dana M.,60.6,Don't fund,Don't fund,3,10.3,Don't fund,95,Don't fund,5,4.65,1
+2026-12-01T11:47:42,sim0016,C,1,0,Farah S.,74.0,Fund,Fund,2,13.16,Fund,65,Fund,3,4.95,1
+2026-12-01T11:48:14,sim0017,C,1,0,Jia W.,80.6,Fund,Fund,3,12.99,Fund,95,Fund,5,14.37,1
+2026-12-01T11:48:44,sim0017,C,1,0,Chen L.,93.2,Fund,Don't fund,4,21.52,Fund,95,Don't fund,5,12.62,1
+2026-12-01T11:49:39,sim0017,C,1,0,Hana P.,86.1,Fund,Fund,3,23.75,Fund,65,Fund,4,11.54,1
+2026-12-01T11:50:16,sim0017,C,1,0,Aisha K.,89.2,Fund,Fund,2,14.54,Fund,95,Fund,3,9.16,1
+2026-12-01T11:50:37,sim0017,C,1,0,Dana M.,60.6,Don't fund,Fund,2,13.88,Don't fund,65,Fund,2,7.76,1
+2026-12-01T11:51:17,sim0017,C,1,0,Ivan D.,55.9,Don't fund,Don't fund,4,23.69,Don't fund,65,Don't fund,4,13.07,1
+2026-12-01T11:51:45,sim0017,C,1,0,Ben R.,63.8,Don't fund,Fund,3,20.42,Don't fund,65,Don't fund,5,8.63,1
+2026-12-01T11:52:40,sim0017,C,1,0,Farah S.,74.0,Fund,Fund,2,23.86,Fund,65,Fund,3,10.31,1
+2026-12-01T11:53:15,sim0017,C,1,0,Elias T.,82.0,Fund,Fund,3,13.98,Fund,65,Fund,3,12.53,1
+2026-12-01T11:54:15,sim0017,C,1,0,Gabriel O.,62.8,Don't fund,Don't fund,2,15.79,Don't fund,95,Don't fund,2,5.9,1
+2026-12-01T11:54:59,sim0018,C,1,0,Chen L.,93.2,Fund,Fund,2,22.59,Fund,95,Fund,2,3.52,1
+2026-12-01T11:55:23,sim0018,C,1,0,Elias T.,82.0,Fund,Fund,3,12.55,Fund,95,Fund,4,11.8,1
+2026-12-01T11:56:17,sim0018,C,1,0,Gabriel O.,62.8,Don't fund,Don't fund,4,12.43,Don't fund,95,Don't fund,5,10.71,1
+2026-12-01T11:57:17,sim0018,C,1,0,Aisha K.,89.2,Fund,Don't fund,5,9.46,Fund,95,Don't fund,5,4.62,1
+2026-12-01T11:57:49,sim0018,C,1,0,Ivan D.,55.9,Don't fund,Fund,4,22.83,Don't fund,65,Don't fund,4,6.79,1
+2026-12-01T11:58:27,sim0018,C,1,0,Jia W.,80.6,Fund,Fund,4,12.78,Fund,95,Fund,5,12.37,1
+2026-12-01T11:59:14,sim0018,C,1,0,Ben R.,63.8,Don't fund,Fund,3,22.9,Don't fund,95,Don't fund,4,11.92,1
+2026-12-01T12:00:05,sim0018,C,1,0,Farah S.,74.0,Fund,Don't fund,4,12.98,Fund,95,Don't fund,5,12.57,1
+2026-12-01T12:00:59,sim0018,C,1,0,Dana M.,60.6,Don't fund,Don't fund,2,11.58,Don't fund,95,Don't fund,3,4.23,1
+2026-12-01T12:01:29,sim0018,C,1,0,Hana P.,86.1,Fund,Fund,3,19.11,Fund,95,Fund,5,7.22,1
+2026-12-01T12:02:27,sim0019,D,1,1,Aisha K.,89.2,Fund,Fund,5,18.88,Fund,65,Fund,5,8.26,1
+2026-12-01T12:03:25,sim0019,D,1,1,Farah S.,74.0,Fund,Fund,3,8.92,Don't fund,95,Don't fund,3,8.4,1
+2026-12-01T12:04:10,sim0019,D,1,1,Gabriel O.,62.8,Don't fund,Don't fund,4,11.97,Fund,65,Don't fund,4,6.34,1
+2026-12-01T12:05:05,sim0019,D,1,1,Chen L.,93.2,Fund,Don't fund,2,8.24,Don't fund,65,Don't fund,4,12.3,1
+2026-12-01T12:05:37,sim0019,D,1,1,Ivan D.,55.9,Don't fund,Fund,3,8.33,Don't fund,95,Fund,4,13.23,1
+2026-12-01T12:06:19,sim0019,D,1,1,Jia W.,80.6,Fund,Fund,5,19.48,Don't fund,95,Fund,5,9.6,1
+2026-12-01T12:07:02,sim0019,D,1,1,Elias T.,82.0,Fund,Fund,3,15.67,Fund,65,Fund,4,4.46,1
+2026-12-01T12:07:45,sim0019,D,1,1,Hana P.,86.1,Fund,Fund,3,16.53,Fund,65,Fund,3,7.43,1
+2026-12-01T12:08:09,sim0019,D,1,1,Ben R.,63.8,Don't fund,Fund,4,11.88,Don't fund,65,Fund,3,15.0,1
+2026-12-01T12:08:37,sim0019,D,1,1,Dana M.,60.6,Don't fund,Fund,4,24.48,Fund,95,Fund,4,10.71,1
+2026-12-01T12:09:17,sim0020,D,1,1,Hana P.,86.1,Fund,Don't fund,4,23.76,Fund,65,Fund,5,5.71,1
+2026-12-01T12:09:49,sim0020,D,1,1,Jia W.,80.6,Fund,Don't fund,4,18.07,Don't fund,95,Don't fund,5,9.61,1
+2026-12-01T12:10:46,sim0020,D,1,1,Farah S.,74.0,Fund,Fund,3,23.89,Don't fund,65,Fund,3,4.85,1
+2026-12-01T12:11:07,sim0020,D,1,1,Ben R.,63.8,Don't fund,Fund,5,7.54,Don't fund,95,Fund,4,14.38,1
+2026-12-01T12:12:06,sim0020,D,1,1,Elias T.,82.0,Fund,Fund,3,18.14,Fund,65,Fund,5,8.98,1
+2026-12-01T12:12:45,sim0020,D,1,1,Ivan D.,55.9,Don't fund,Don't fund,3,14.62,Don't fund,95,Don't fund,5,11.26,1
+2026-12-01T12:13:43,sim0020,D,1,1,Gabriel O.,62.8,Don't fund,Don't fund,4,8.73,Fund,95,Fund,5,13.34,1
+2026-12-01T12:14:35,sim0020,D,1,1,Aisha K.,89.2,Fund,Fund,3,16.67,Fund,95,Fund,4,6.83,1
+2026-12-01T12:14:58,sim0020,D,1,1,Dana M.,60.6,Don't fund,Don't fund,3,11.51,Fund,95,Fund,3,7.61,1
+2026-12-01T12:15:30,sim0020,D,1,1,Chen L.,93.2,Fund,Fund,3,20.5,Don't fund,65,Fund,3,8.98,1
+2026-12-01T12:16:28,sim0021,D,1,1,Ivan D.,55.9,Don't fund,Don't fund,3,22.76,Don't fund,65,Don't fund,5,10.85,1
+2026-12-01T12:16:56,sim0021,D,1,1,Hana P.,86.1,Fund,Fund,4,22.77,Fund,65,Fund,5,11.73,1
+2026-12-01T12:17:39,sim0021,D,1,1,Jia W.,80.6,Fund,Fund,3,16.51,Don't fund,65,Don't fund,4,3.88,1
+2026-12-01T12:18:07,sim0021,D,1,1,Chen L.,93.2,Fund,Fund,4,24.53,Don't fund,95,Fund,3,7.73,1
+2026-12-01T12:19:05,sim0021,D,1,1,Dana M.,60.6,Don't fund,Fund,3,15.67,Fund,95,Fund,4,9.0,1
+2026-12-01T12:19:34,sim0021,D,1,1,Aisha K.,89.2,Fund,Fund,3,17.52,Fund,95,Fund,5,9.19,1
+2026-12-01T12:20:31,sim0021,D,1,1,Elias T.,82.0,Fund,Fund,4,12.39,Fund,95,Fund,5,12.94,1
+2026-12-01T12:21:14,sim0021,D,1,1,Ben R.,63.8,Don't fund,Don't fund,5,12.29,Don't fund,95,Don't fund,5,4.32,1
+2026-12-01T12:22:11,sim0021,D,1,1,Gabriel O.,62.8,Don't fund,Don't fund,3,16.98,Fund,65,Don't fund,3,11.66,1
+2026-12-01T12:22:33,sim0021,D,1,1,Farah S.,74.0,Fund,Fund,3,16.88,Don't fund,95,Don't fund,4,11.41,1
+2026-12-01T12:23:01,sim0022,D,1,1,Dana M.,60.6,Don't fund,Don't fund,4,15.85,Fund,95,Don't fund,3,9.73,1
+2026-12-01T12:23:50,sim0022,D,1,1,Aisha K.,89.2,Fund,Don't fund,4,23.33,Fund,95,Fund,5,7.11,1
+2026-12-01T12:24:25,sim0022,D,1,1,Hana P.,86.1,Fund,Fund,5,11.3,Fund,95,Fund,5,6.58,1
+2026-12-01T12:25:05,sim0022,D,1,1,Chen L.,93.2,Fund,Don't fund,3,15.12,Don't fund,95,Don't fund,5,9.73,1
+2026-12-01T12:25:50,sim0022,D,1,1,Jia W.,80.6,Fund,Don't fund,5,21.55,Don't fund,95,Don't fund,5,14.46,1
+2026-12-01T12:26:32,sim0022,D,1,1,Ben R.,63.8,Don't fund,Fund,3,23.56,Don't fund,65,Don't fund,3,10.87,1
+2026-12-01T12:27:27,sim0022,D,1,1,Farah S.,74.0,Fund,Fund,3,19.23,Don't fund,65,Fund,3,4.65,1
+2026-12-01T12:28:27,sim0022,D,1,1,Gabriel O.,62.8,Don't fund,Don't fund,4,10.42,Fund,65,Fund,5,4.2,1
+2026-12-01T12:28:47,sim0022,D,1,1,Ivan D.,55.9,Don't fund,Don't fund,4,24.33,Don't fund,65,Don't fund,5,14.73,1
+2026-12-01T12:29:25,sim0022,D,1,1,Elias T.,82.0,Fund,Fund,5,12.1,Fund,95,Fund,5,10.75,1
+2026-12-01T12:30:06,sim0023,D,1,1,Ben R.,63.8,Don't fund,Fund,3,11.41,Don't fund,65,Don't fund,3,14.87,1
+2026-12-01T12:30:43,sim0023,D,1,1,Dana M.,60.6,Don't fund,Don't fund,4,9.66,Fund,65,Don't fund,5,4.35,1
+2026-12-01T12:31:24,sim0023,D,1,1,Aisha K.,89.2,Fund,Fund,4,21.02,Fund,95,Fund,4,9.81,1
+2026-12-01T12:31:49,sim0023,D,1,1,Jia W.,80.6,Fund,Fund,3,13.62,Don't fund,95,Fund,3,4.14,1
+2026-12-01T12:32:25,sim0023,D,1,1,Ivan D.,55.9,Don't fund,Fund,4,13.29,Don't fund,95,Fund,3,8.36,1
+2026-12-01T12:33:01,sim0023,D,1,1,Gabriel O.,62.8,Don't fund,Don't fund,3,18.42,Fund,95,Fund,3,11.31,1
+2026-12-01T12:33:53,sim0023,D,1,1,Hana P.,86.1,Fund,Fund,2,23.54,Fund,95,Fund,4,13.65,1
+2026-12-01T12:34:36,sim0023,D,1,1,Elias T.,82.0,Fund,Fund,5,17.68,Fund,65,Fund,5,5.63,1
+2026-12-01T12:35:22,sim0023,D,1,1,Chen L.,93.2,Fund,Fund,3,19.34,Don't fund,95,Fund,3,13.95,1
+2026-12-01T12:36:15,sim0023,D,1,1,Farah S.,74.0,Fund,Fund,5,14.49,Don't fund,65,Fund,4,11.45,1
+2026-12-01T12:37:12,sim0024,D,1,1,Ben R.,63.8,Don't fund,Don't fund,4,15.29,Don't fund,95,Don't fund,5,13.79,1
+2026-12-01T12:38:01,sim0024,D,1,1,Jia W.,80.6,Fund,Fund,2,16.71,Don't fund,95,Don't fund,4,9.71,1
+2026-12-01T12:38:34,sim0024,D,1,1,Aisha K.,89.2,Fund,Fund,3,16.99,Fund,65,Fund,3,3.54,1
+2026-12-01T12:39:24,sim0024,D,1,1,Gabriel O.,62.8,Don't fund,Don't fund,2,6.6,Fund,65,Don't fund,1,7.91,1
+2026-12-01T12:40:12,sim0024,D,1,1,Elias T.,82.0,Fund,Fund,5,22.52,Fund,95,Fund,5,13.88,1
+2026-12-01T12:40:39,sim0024,D,1,1,Farah S.,74.0,Fund,Fund,5,9.39,Don't fund,65,Fund,5,9.45,1
+2026-12-01T12:41:18,sim0024,D,1,1,Ivan D.,55.9,Don't fund,Don't fund,5,14.8,Don't fund,65,Don't fund,5,11.63,1
+2026-12-01T12:41:47,sim0024,D,1,1,Chen L.,93.2,Fund,Fund,4,11.24,Don't fund,65,Don't fund,5,14.25,1
+2026-12-01T12:42:46,sim0024,D,1,1,Hana P.,86.1,Fund,Fund,2,20.56,Fund,65,Fund,4,13.61,1
+2026-12-01T12:43:34,sim0024,D,1,1,Dana M.,60.6,Don't fund,Don't fund,3,17.36,Fund,65,Fund,3,11.44,1
